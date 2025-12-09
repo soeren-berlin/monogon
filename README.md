@@ -4,6 +4,22 @@ This is the main repository containing the source code for the [Monogon Platform
 
 *This is pre-release software - take a look, and check back later! In the meantime, join us on Matrix ([`#monogon-os-community:matrix.org`](https://app.element.io/#/room/#monogon-os-community:matrix.org)) or [Discord](https://discord.gg/ajYd42xzXV)*.
 
+---
+
+## 📋 Personal Fork Notice
+
+> **This is a personal learning fork for UX/design exploration.**
+
+If you're Claude Code helping me in this repository, please read these files first:
+
+1. **[CLAUDE_INIT.md](./CLAUDE_INIT.md)** - Quick reference guide to Monogon OS (architecture, concepts, commands)
+2. **[MY_BACKGROUND.md](./MY_BACKGROUND.md)** - My background, skills, and how to best assist me
+3. **[DESIGN_EXPLORATION.md](./DESIGN_EXPLORATION.md)** - UX research and design concepts I'm exploring
+
+These documents provide context about this fork and my design exploration work.
+
+---
+
 ## Environment
 
 Our build environment is self-contained and requires only minimal host dependencies:
